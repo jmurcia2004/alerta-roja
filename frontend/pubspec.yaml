@@ -1,0 +1,22 @@
+# pubspec.yaml
+name: alerta_bomberos
+description: App Alerta Roja
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  http: ^1.2.2
+  image_picker: ^1.1.7
+  geolocator: ^13.0.2
+  google_maps_flutter: ^2.9.0
+  shared_preferences: ^2.2.3
+  url_launcher: ^6.3.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/img/img_1.png
